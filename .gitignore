@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+analysis/figures_stage4/
+data/*_reproduced.csv
+*.opju
+*.docx
+*.pdf
+*.tiff
+*.png
+*.jpg
