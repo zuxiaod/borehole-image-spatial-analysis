@@ -1,11 +1,11 @@
 __pycache__/
 .pytest_cache/
 *.py[cod]
-analysis/figures_stage4/
-data/*.csv
-!data/README.md
 raw_data/
 _code_repo_excluded_inputs/
+data/
+analysis/
+scripts/
 *JPG/
 *米/
 synthetic_results/
